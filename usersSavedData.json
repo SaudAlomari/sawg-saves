@@ -200,7 +200,8 @@
       "p-mwtkqf1p253c",
       "p-mwpjnkp81149",
       "p-mwpj7dcnfcf3",
-      "p-mwpjqt1t4c90"
+      "p-mwpjqt1t4c90",
+      "p-mwseo38k78f9"
     ],
     "skipped": [],
     "hinted": [
@@ -214,21 +215,12 @@
       "p-mwpjk4vd0a65": 2,
       "p-mwpjnkp81149": 1
     },
-    "extra": {},
-    "word": {
-      "p-mwseo38k78f9": {
-        "s": "xfXAr86r",
-        "g": [
-          "حبر",
-          "صغر",
-          "ءشو",
-          "لام",
-          "جاؤ"
-        ]
-      }
+    "extra": {
+      "p-mwseo38k78f9": 0
     },
+    "word": {},
     "current": "p-mwseo38k78f9",
-    "updatedAt": "2026-11-28T16:57:45.527Z"
+    "updatedAt": "2026-11-28T16:58:05.350Z"
   },
   "conan": {
     "solved": [
