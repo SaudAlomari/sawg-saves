@@ -335,29 +335,21 @@
       "p-mwpg9p1o",
       "p-mwpjk4vd0a65",
       "p-mwqp8rur2ddd",
-      "p-mwtkqf1p253c"
+      "p-mwtkqf1p253c",
+      "p-mwseo38k78f9"
     ],
     "skipped": [],
     "hinted": [],
     "postponed": {},
     "postpones": 0,
     "misses": {},
-    "extra": {},
-    "word": {
-      "p-mwseo38k78f9": {
-        "s": "/fTirs6r",
-        "g": [
-          "سعل",
-          "خمد",
-          "دمر",
-          "دمي",
-          "دمه"
-        ]
-      }
+    "extra": {
+      "p-mwseo38k78f9": 0
     },
+    "word": {},
     "wordle": {},
     "current": "p-mwseo38k78f9",
-    "updatedAt": "2026-11-28T19:25:05.730Z"
+    "updatedAt": "2026-11-28T19:25:56.558Z"
   },
   "daryl": {
     "solved": [
