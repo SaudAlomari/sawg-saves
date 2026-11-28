@@ -201,5 +201,17 @@
     "word": {},
     "current": "p-mwpaobft",
     "updatedAt": "2026-11-28T16:43:43.851Z"
+  },
+  "conan": {
+    "solved": [],
+    "skipped": [],
+    "hinted": [],
+    "postponed": {},
+    "postpones": 0,
+    "misses": {},
+    "extra": {},
+    "word": {},
+    "current": "p-mwpaobft",
+    "updatedAt": "2026-11-28T16:44:00.340Z"
   }
 }
