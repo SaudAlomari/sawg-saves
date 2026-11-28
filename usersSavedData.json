@@ -342,5 +342,18 @@
     "wordle": {},
     "current": "p-mwpaobft",
     "updatedAt": "2026-11-28T19:18:06.512Z"
+  },
+  "daryl": {
+    "solved": [],
+    "skipped": [],
+    "hinted": [],
+    "postponed": {},
+    "postpones": 0,
+    "misses": {},
+    "extra": {},
+    "word": {},
+    "wordle": {},
+    "current": "p-mwpaobft",
+    "updatedAt": "2026-11-28T19:18:57.302Z"
   }
 }
