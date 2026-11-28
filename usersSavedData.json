@@ -191,7 +191,9 @@
     "displayName": "فروحة"
   },
   "nwaf": {
-    "solved": [],
+    "solved": [
+      "p-mwpaobft"
+    ],
     "skipped": [],
     "hinted": [],
     "postponed": {},
@@ -200,7 +202,7 @@
     "extra": {},
     "word": {},
     "current": "p-mwpaobft",
-    "updatedAt": "2026-11-28T16:43:43.851Z"
+    "updatedAt": "2026-11-28T16:44:05.204Z"
   },
   "conan": {
     "solved": [],
