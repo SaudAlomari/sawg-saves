@@ -239,7 +239,8 @@
       "p-mwpg9p1o",
       "p-mwpjk4vd0a65",
       "p-mwqp8rur2ddd",
-      "p-mwtkqf1p253c"
+      "p-mwtkqf1p253c",
+      "p-mwseo38k78f9"
     ],
     "skipped": [],
     "hinted": [],
@@ -250,20 +251,11 @@
     "misses": {
       "p-mwpjk4vd0a65": 2
     },
-    "extra": {},
-    "word": {
-      "p-mwseo38k78f9": {
-        "s": "8fTvrsqr",
-        "g": [
-          "مطر",
-          "شمس",
-          "بيت",
-          "اوه",
-          "صثن"
-        ]
-      }
+    "extra": {
+      "p-mwseo38k78f9": 0
     },
+    "word": {},
     "current": "p-mwseo38k78f9",
-    "updatedAt": "2026-11-28T17:02:39.471Z"
+    "updatedAt": "2026-11-28T17:02:46.973Z"
   }
 }
