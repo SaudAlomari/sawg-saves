@@ -5,5 +5,12 @@
     "salt": "ffdf478f178611ab17bf1c9b922ba82b",
     "hash": "ec674dd3d0c9c9b41eba8fd77223ee6f24f1429cc85916ffcaae1c2e2e6a84ac",
     "requestedAt": "2026-11-28T16:40:23.334Z"
+  },
+  "nwaf": {
+    "username": "nwaf",
+    "displayName": "nwaf",
+    "salt": "068b4aaf05a39b912114fa687c7ea88a",
+    "hash": "8307435ed173f3fe891ca95566382ef43c9c7437e84b7d6f9d13d2749d9ae390",
+    "requestedAt": "2026-11-28T16:41:52.770Z"
   }
 }
