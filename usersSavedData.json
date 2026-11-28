@@ -104,7 +104,7 @@
     ],
     "skipped": [],
     "hinted": [],
-    "updatedAt": "2026-11-28T20:05:49.609Z",
+    "updatedAt": "2026-11-28T20:06:07.346Z",
     "displayName": "N30o0my",
     "postponed": {
       "p-mwrzru8ebbcc": 18
@@ -123,7 +123,9 @@
     "word": {
       "p-mwsex5rhe34b": {
         "s": "26rc9cmv5Ko=",
-        "g": []
+        "g": [
+          "سيبا"
+        ]
       }
     },
     "wordle": {}
