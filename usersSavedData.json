@@ -31,7 +31,7 @@
     ],
     "skipped": [],
     "hinted": [],
-    "updatedAt": "2026-11-28T19:20:07.355Z",
+    "updatedAt": "2026-11-28T19:20:39.293Z",
     "anonymous": true,
     "postponed": {},
     "postpones": 0,
@@ -63,16 +63,7 @@
       }
     },
     "wordle": {
-      "cur": {
-        "s": "xfXgrtOr",
-        "g": [
-          "قاع",
-          "تنه",
-          "بية",
-          "روم",
-          "جحل"
-        ]
-      },
+      "cur": null,
       "bought": 3,
       "won": 2
     }
