@@ -100,11 +100,12 @@
       "p-mws1kfie2552",
       "p-mws1oc918b1a",
       "p-mwse2ukr8d47",
-      "p-mwsdy5ry9e26"
+      "p-mwsdy5ry9e26",
+      "p-mwsex5rhe34b"
     ],
     "skipped": [],
     "hinted": [],
-    "updatedAt": "2026-11-28T20:07:23.563Z",
+    "updatedAt": "2026-11-28T20:07:42.746Z",
     "displayName": "N30o0my",
     "postponed": {
       "p-mwrzru8ebbcc": 18
@@ -117,21 +118,11 @@
       "p-mwseup0gc70c": 1,
       "p-mwseuyo15faf": 2,
       "p-mws1x4m3a65f": 1,
-      "p-mwse2ukr8d47": 1
+      "p-mwse2ukr8d47": 1,
+      "p-mwsex5rhe34b": 1
     },
     "current": "p-mwsex5rhe34b",
-    "word": {
-      "p-mwsex5rhe34b": {
-        "s": "26rc9cmv5Ko=",
-        "g": [
-          "سيبا",
-          "قفوة",
-          "هعشم",
-          "كردح",
-          "جخصز"
-        ]
-      }
-    },
+    "word": {},
     "wordle": {}
   },
   "azzah": {
