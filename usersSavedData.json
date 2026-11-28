@@ -363,7 +363,8 @@
     ],
     "skipped": [],
     "hinted": [
-      "p-mwpdpl6p#0#s"
+      "p-mwpdpl6p#0#s",
+      "p-mwpdpl6p#1#b"
     ],
     "postponed": {},
     "postpones": 0,
@@ -375,7 +376,7 @@
     "word": {},
     "wordle": {},
     "current": "p-mwpdpl6p",
-    "updatedAt": "2026-11-28T20:42:57.041Z"
+    "updatedAt": "2026-11-28T20:43:09.300Z"
   },
   "daryl": {
     "solved": [
