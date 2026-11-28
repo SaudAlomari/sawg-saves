@@ -329,7 +329,9 @@
     "updatedAt": "2026-11-28T18:24:50.898Z"
   },
   "omar": {
-    "solved": [],
+    "solved": [
+      "p-mwpaobft"
+    ],
     "skipped": [],
     "hinted": [],
     "postponed": {},
@@ -339,6 +341,6 @@
     "word": {},
     "wordle": {},
     "current": "p-mwpaobft",
-    "updatedAt": "2026-11-28T19:17:34.459Z"
+    "updatedAt": "2026-11-28T19:18:06.512Z"
   }
 }
