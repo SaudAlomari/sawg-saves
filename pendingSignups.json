@@ -1,9 +1,1 @@
-{
-  "daryl": {
-    "username": "daryl",
-    "displayName": "daryl",
-    "salt": "e460335a0f2391b6981da30a732e6e35",
-    "hash": "d70481ee34964b2989599db7476cbe32d93d1e51692d390fd40ecfb3c5efdc54",
-    "requestedAt": "2026-11-28T19:18:04.601Z"
-  }
-}
+{}
