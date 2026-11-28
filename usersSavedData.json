@@ -374,9 +374,14 @@
     "postpones": 0,
     "misses": {},
     "extra": {},
-    "word": {},
+    "word": {
+      "p-mwseo38k78f9": {
+        "s": "2/XPr+Kq",
+        "g": []
+      }
+    },
     "wordle": {},
-    "current": "p-mwtkqf1p253c",
-    "updatedAt": "2026-11-28T19:22:00.307Z"
+    "current": "p-mwseo38k78f9",
+    "updatedAt": "2026-11-28T19:22:02.035Z"
   }
 }
