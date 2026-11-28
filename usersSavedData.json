@@ -279,8 +279,13 @@
       "p-mwseo38k78f9": 0,
       "p-mwseubuef84b": 1
     },
-    "word": {},
-    "current": "p-mwps2rvnd79c",
-    "updatedAt": "2026-11-28T17:20:23.910Z"
+    "word": {
+      "p-mwseup0gc70c": {
+        "s": "7avf9eKu5Ko=",
+        "g": []
+      }
+    },
+    "current": "p-mwseup0gc70c",
+    "updatedAt": "2026-11-28T17:20:27.408Z"
   }
 }
