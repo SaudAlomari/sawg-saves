@@ -89,11 +89,12 @@
       "p-mwtkqf1p253c",
       "p-mwseo38k78f9",
       "p-mwtklfu5a552",
-      "p-mwseubuef84b"
+      "p-mwseubuef84b",
+      "p-mwseup0gc70c"
     ],
     "skipped": [],
     "hinted": [],
-    "updatedAt": "2026-11-28T20:01:47.095Z",
+    "updatedAt": "2026-11-28T20:01:56.293Z",
     "displayName": "N30o0my",
     "postponed": {
       "p-mwrzru8ebbcc": 18
@@ -102,20 +103,11 @@
     "misses": {},
     "extra": {
       "p-mwseo38k78f9": 0,
-      "p-mwseubuef84b": 1
+      "p-mwseubuef84b": 1,
+      "p-mwseup0gc70c": 1
     },
     "current": "p-mwseup0gc70c",
-    "word": {
-      "p-mwseup0gc70c": {
-        "s": "ware9eSu5Ko=",
-        "g": [
-          "قلوب",
-          "تامس",
-          "عخحى",
-          "كرشف"
-        ]
-      }
-    },
+    "word": {},
     "wordle": {}
   },
   "azzah": {
