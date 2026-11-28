@@ -31,7 +31,7 @@
     ],
     "skipped": [],
     "hinted": [],
-    "updatedAt": "2026-11-28T18:38:41.619Z",
+    "updatedAt": "2026-11-28T18:52:29.004Z",
     "anonymous": true,
     "postponed": {},
     "postpones": 0,
@@ -61,6 +61,13 @@
         "s": "4avY9cCv4qo=",
         "g": []
       }
+    },
+    "wordle": {
+      "cur": {
+        "s": "7av89O2uz6s=",
+        "g": []
+      },
+      "bought": 1
     }
   },
   "nwafy": {
