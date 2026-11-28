@@ -358,7 +358,9 @@
       "p-mwpaobft",
       "p-mwpevcfx"
     ],
-    "skipped": [],
+    "skipped": [
+      "p-mwpg9p1o"
+    ],
     "hinted": [],
     "postponed": {},
     "postpones": 0,
@@ -367,6 +369,6 @@
     "word": {},
     "wordle": {},
     "current": "p-mwpg9p1o",
-    "updatedAt": "2026-11-28T19:19:16.401Z"
+    "updatedAt": "2026-11-28T19:20:50.757Z"
   }
 }
