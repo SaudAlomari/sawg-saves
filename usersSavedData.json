@@ -31,7 +31,7 @@
     ],
     "skipped": [],
     "hinted": [],
-    "updatedAt": "2026-11-28T18:53:02.933Z",
+    "updatedAt": "2026-11-28T18:53:17.833Z",
     "anonymous": true,
     "postponed": {},
     "postpones": 0,
@@ -63,16 +63,9 @@
       }
     },
     "wordle": {
-      "cur": {
-        "s": "7av89O2uz6s=",
-        "g": [
-          "قاتل",
-          "فعنم",
-          "وزةه",
-          "يبخح"
-        ]
-      },
-      "bought": 1
+      "cur": null,
+      "bought": 1,
+      "won": 1
     }
   },
   "nwafy": {
