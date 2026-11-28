@@ -352,10 +352,15 @@
     "postpones": 0,
     "misses": {},
     "extra": {},
-    "word": {},
+    "word": {
+      "p-mwseo38k78f9": {
+        "s": "8fTAr+aq",
+        "g": []
+      }
+    },
     "wordle": {},
-    "current": "p-mwtkqf1p253c",
-    "updatedAt": "2026-11-28T19:20:28.546Z"
+    "current": "p-mwseo38k78f9",
+    "updatedAt": "2026-11-28T19:20:31.103Z"
   },
   "daryl": {
     "solved": [
