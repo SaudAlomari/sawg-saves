@@ -88,11 +88,12 @@
       "p-mwrzpttm60e8",
       "p-mwtkqf1p253c",
       "p-mwseo38k78f9",
-      "p-mwtklfu5a552"
+      "p-mwtklfu5a552",
+      "p-mwseubuef84b"
     ],
     "skipped": [],
     "hinted": [],
-    "updatedAt": "2026-11-28T19:55:33.973Z",
+    "updatedAt": "2026-11-28T19:55:48.694Z",
     "displayName": "N30o0my",
     "postponed": {
       "p-mwrzru8ebbcc": 18
@@ -100,20 +101,11 @@
     "postpones": 1,
     "misses": {},
     "extra": {
-      "p-mwseo38k78f9": 0
+      "p-mwseo38k78f9": 0,
+      "p-mwseubuef84b": 1
     },
     "current": "p-mwseubuef84b",
-    "word": {
-      "p-mwseubuef84b": {
-        "s": "wKr19Nav46o=",
-        "g": [
-          "سيلت",
-          "فقعح",
-          "شرنم",
-          "كدوة"
-        ]
-      }
-    },
+    "word": {},
     "wordle": {}
   },
   "azzah": {
