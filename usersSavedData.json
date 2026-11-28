@@ -192,7 +192,8 @@
   },
   "nwaf": {
     "solved": [
-      "p-mwpaobft"
+      "p-mwpaobft",
+      "p-mwpevcfx"
     ],
     "skipped": [],
     "hinted": [],
@@ -202,7 +203,7 @@
     "extra": {},
     "word": {},
     "current": "p-mwpevcfx",
-    "updatedAt": "2026-11-28T16:44:09.218Z"
+    "updatedAt": "2026-11-28T16:44:24.786Z"
   },
   "conan": {
     "solved": [
