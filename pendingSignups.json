@@ -1,11 +1,4 @@
 {
-  "omar": {
-    "username": "omar",
-    "displayName": "omar",
-    "salt": "ba8562b3feba4b716cd33a29ab60d90f",
-    "hash": "26af5c946f9369a61921efec715fe5e59a1778f08789e6fe37ca62f5636b53dd",
-    "requestedAt": "2026-11-28T19:14:45.148Z"
-  },
   "daryl": {
     "username": "daryl",
     "displayName": "daryl",
