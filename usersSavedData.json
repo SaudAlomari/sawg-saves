@@ -358,7 +358,8 @@
       "p-mwtkqf1p253c",
       "p-mwseo38k78f9",
       "p-mwpj7dcnfcf3",
-      "p-mwtklfu5a552"
+      "p-mwtklfu5a552",
+      "p-mwseubuef84b"
     ],
     "skipped": [],
     "hinted": [],
@@ -366,23 +367,13 @@
     "postpones": 0,
     "misses": {},
     "extra": {
-      "p-mwseo38k78f9": 0
+      "p-mwseo38k78f9": 0,
+      "p-mwseubuef84b": 1
     },
-    "word": {
-      "p-mwseubuef84b": {
-        "s": "46vb9eGuzas=",
-        "g": [
-          "بلات",
-          "قفعن",
-          "مكسي",
-          "روحج",
-          "صهزد"
-        ]
-      }
-    },
+    "word": {},
     "wordle": {},
     "current": "p-mwseubuef84b",
-    "updatedAt": "2026-11-28T20:42:29.466Z"
+    "updatedAt": "2026-11-28T20:42:34.689Z"
   },
   "daryl": {
     "solved": [
