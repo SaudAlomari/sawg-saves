@@ -31,7 +31,7 @@
     ],
     "skipped": [],
     "hinted": [],
-    "updatedAt": "2026-11-28T19:19:42.661Z",
+    "updatedAt": "2026-11-28T19:19:47.686Z",
     "anonymous": true,
     "postponed": {},
     "postpones": 0,
@@ -65,7 +65,9 @@
     "wordle": {
       "cur": {
         "s": "xfXgrtOr",
-        "g": []
+        "g": [
+          "قاع"
+        ]
       },
       "bought": 3,
       "won": 2
