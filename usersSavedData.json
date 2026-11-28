@@ -221,7 +221,8 @@
       "p-mws1kfie2552",
       "p-mws1oc918b1a",
       "p-mwse2ukr8d47",
-      "p-mwsdy5ry9e26"
+      "p-mwsdy5ry9e26",
+      "p-mwsex5rhe34b"
     ],
     "skipped": [],
     "hinted": [
@@ -245,22 +246,12 @@
       "p-mwseup0gc70c": 1,
       "p-mwseuyo15faf": 2,
       "p-mws1x4m3a65f": 1,
-      "p-mwse2ukr8d47": 1
+      "p-mwse2ukr8d47": 1,
+      "p-mwsex5rhe34b": 1
     },
-    "word": {
-      "p-mwsex5rhe34b": {
-        "s": "wKrw9OKu56o=",
-        "g": [
-          "لتين",
-          "حمار",
-          "نموش",
-          "نمله",
-          "نملك"
-        ]
-      }
-    },
+    "word": {},
     "current": "p-mwsex5rhe34b",
-    "updatedAt": "2026-11-28T17:55:29.557Z"
+    "updatedAt": "2026-11-28T17:55:58.593Z"
   },
   "conan": {
     "solved": [
