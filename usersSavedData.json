@@ -31,7 +31,7 @@
     ],
     "skipped": [],
     "hinted": [],
-    "updatedAt": "2026-11-28T18:52:29.004Z",
+    "updatedAt": "2026-11-28T18:52:43.888Z",
     "anonymous": true,
     "postponed": {},
     "postpones": 0,
@@ -65,7 +65,9 @@
     "wordle": {
       "cur": {
         "s": "7av89O2uz6s=",
-        "g": []
+        "g": [
+          "قاتل"
+        ]
       },
       "bought": 1
     }
