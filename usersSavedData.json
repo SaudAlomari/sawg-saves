@@ -208,7 +208,8 @@
       "p-mwpdpl6p",
       "p-mwpkkea5a20f",
       "p-mwpkukvcde0f",
-      "p-mwps2rvnd79c"
+      "p-mwps2rvnd79c",
+      "p-mwseup0gc70c"
     ],
     "skipped": [],
     "hinted": [
@@ -227,21 +228,12 @@
     },
     "extra": {
       "p-mwseo38k78f9": 0,
-      "p-mwseubuef84b": 1
+      "p-mwseubuef84b": 1,
+      "p-mwseup0gc70c": 1
     },
-    "word": {
-      "p-mwseup0gc70c": {
-        "s": "7avT9dWv26s=",
-        "g": [
-          "لتين",
-          "مةىؤ",
-          "شضقغ",
-          "غلاخ"
-        ]
-      }
-    },
+    "word": {},
     "current": "p-mwseup0gc70c",
-    "updatedAt": "2026-11-28T17:23:03.700Z"
+    "updatedAt": "2026-11-28T17:24:19.104Z"
   },
   "conan": {
     "solved": [
