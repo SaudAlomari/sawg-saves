@@ -238,8 +238,13 @@
       "p-mwpjk4vd0a65": 2
     },
     "extra": {},
-    "word": {},
-    "current": "p-mwtkqf1p253c",
-    "updatedAt": "2026-11-28T16:52:05.537Z"
+    "word": {
+      "p-mwseo38k78f9": {
+        "s": "xfXlrsmr",
+        "g": []
+      }
+    },
+    "current": "p-mwseo38k78f9",
+    "updatedAt": "2026-11-28T16:52:07.384Z"
   }
 }
