@@ -283,7 +283,8 @@
       "p-mwr0sdw20c36",
       "p-mwrzpttm60e8",
       "p-mwtkmsj34809",
-      "p-mwrztu85ee7d"
+      "p-mwrztu85ee7d",
+      "p-mwseuyo15faf"
     ],
     "skipped": [],
     "hinted": [
@@ -306,21 +307,11 @@
     "extra": {
       "p-mwseo38k78f9": 0,
       "p-mwseubuef84b": 1,
-      "p-mwseup0gc70c": 1
+      "p-mwseup0gc70c": 1,
+      "p-mwseuyo15faf": 2
     },
-    "word": {
-      "p-mwseuyo15faf": {
-        "s": "zq7jq9P1yK/mqg==",
-        "g": [
-          "تالين",
-          "بثهحر",
-          "سقفمد",
-          "ةوزكش",
-          "اهداه"
-        ]
-      }
-    },
+    "word": {},
     "current": "p-mwseuyo15faf",
-    "updatedAt": "2026-11-28T17:49:01.058Z"
+    "updatedAt": "2026-11-28T17:50:11.006Z"
   }
 }
