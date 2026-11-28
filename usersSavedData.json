@@ -93,11 +93,12 @@
       "p-mwseup0gc70c",
       "p-mwtkmsj34809",
       "p-mwrzru8ebbcc",
-      "p-mwrztu85ee7d"
+      "p-mwrztu85ee7d",
+      "p-mwseuyo15faf"
     ],
     "skipped": [],
     "hinted": [],
-    "updatedAt": "2026-11-28T20:03:41.614Z",
+    "updatedAt": "2026-11-28T20:03:53.604Z",
     "displayName": "N30o0my",
     "postponed": {
       "p-mwrzru8ebbcc": 18
@@ -107,20 +108,11 @@
     "extra": {
       "p-mwseo38k78f9": 0,
       "p-mwseubuef84b": 1,
-      "p-mwseup0gc70c": 1
+      "p-mwseup0gc70c": 1,
+      "p-mwseuyo15faf": 2
     },
     "current": "p-mwseuyo15faf",
-    "word": {
-      "p-mwseuyo15faf": {
-        "s": "w67OqvD0yq/Qqw==",
-        "g": [
-          "فعخحج",
-          "شسيبل",
-          "اتنمم",
-          "روزدك"
-        ]
-      }
-    },
+    "word": {},
     "wordle": {}
   },
   "azzah": {
