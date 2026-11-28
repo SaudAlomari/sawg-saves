@@ -5,5 +5,12 @@
     "salt": "ba8562b3feba4b716cd33a29ab60d90f",
     "hash": "26af5c946f9369a61921efec715fe5e59a1778f08789e6fe37ca62f5636b53dd",
     "requestedAt": "2026-11-28T19:14:45.148Z"
+  },
+  "daryl": {
+    "username": "daryl",
+    "displayName": "daryl",
+    "salt": "e2ff9127c6af2140bc5faedea16850a4",
+    "hash": "daea813d5c681040d7789d0e94ad5a53b9df2c23667f968d33b0d24d484765c5",
+    "requestedAt": "2026-11-28T19:15:58.058Z"
   }
 }
