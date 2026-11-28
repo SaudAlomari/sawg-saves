@@ -86,31 +86,23 @@
       "p-mwps2rvnd79c",
       "p-mwr0sdw20c36",
       "p-mwrzpttm60e8",
-      "p-mwtkqf1p253c"
+      "p-mwtkqf1p253c",
+      "p-mwseo38k78f9"
     ],
     "skipped": [],
     "hinted": [],
-    "updatedAt": "2026-11-28T19:53:12.440Z",
+    "updatedAt": "2026-11-28T19:53:38.809Z",
     "displayName": "N30o0my",
     "postponed": {
       "p-mwrzru8ebbcc": 18
     },
     "postpones": 1,
     "misses": {},
-    "extra": {},
-    "current": "p-mwseo38k78f9",
-    "word": {
-      "p-mwseo38k78f9": {
-        "s": "2/Xjrsmr",
-        "g": [
-          "رعد",
-          "ورد",
-          "شهح",
-          "خمس",
-          "تلق"
-        ]
-      }
+    "extra": {
+      "p-mwseo38k78f9": 0
     },
+    "current": "p-mwseo38k78f9",
+    "word": {},
     "wordle": {}
   },
   "azzah": {
