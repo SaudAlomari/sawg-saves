@@ -331,7 +331,8 @@
   "omar": {
     "solved": [
       "p-mwpaobft",
-      "p-mwpevcfx"
+      "p-mwpevcfx",
+      "p-mwpg9p1o"
     ],
     "skipped": [],
     "hinted": [],
@@ -342,7 +343,7 @@
     "word": {},
     "wordle": {},
     "current": "p-mwpg9p1o",
-    "updatedAt": "2026-11-28T19:18:17.578Z"
+    "updatedAt": "2026-11-28T19:18:50.254Z"
   },
   "daryl": {
     "solved": [
