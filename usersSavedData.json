@@ -368,10 +368,15 @@
     "extra": {
       "p-mwseo38k78f9": 0
     },
-    "word": {},
+    "word": {
+      "p-mwseubuef84b": {
+        "s": "wKrc9cuv6ao=",
+        "g": []
+      }
+    },
     "wordle": {},
-    "current": "p-mwtklfu5a552",
-    "updatedAt": "2026-11-28T20:38:51.150Z"
+    "current": "p-mwseubuef84b",
+    "updatedAt": "2026-11-28T20:38:53.399Z"
   },
   "daryl": {
     "solved": [
