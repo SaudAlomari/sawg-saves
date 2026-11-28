@@ -363,7 +363,8 @@
       "p-mwpevcfx",
       "p-mwpjk4vd0a65",
       "p-mwqp8rur2ddd",
-      "p-mwtkqf1p253c"
+      "p-mwtkqf1p253c",
+      "p-mwseo38k78f9"
     ],
     "skipped": [
       "p-mwpg9p1o"
@@ -372,21 +373,12 @@
     "postponed": {},
     "postpones": 0,
     "misses": {},
-    "extra": {},
-    "word": {
-      "p-mwseo38k78f9": {
-        "s": "2/XPr+Kq",
-        "g": [
-          "شمس",
-          "مشط",
-          "عرق",
-          "كلب",
-          "كبك"
-        ]
-      }
+    "extra": {
+      "p-mwseo38k78f9": 0
     },
+    "word": {},
     "wordle": {},
     "current": "p-mwseo38k78f9",
-    "updatedAt": "2026-11-28T19:24:17.398Z"
+    "updatedAt": "2026-11-28T19:25:15.054Z"
   }
 }
