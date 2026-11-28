@@ -93,7 +93,7 @@
     ],
     "skipped": [],
     "hinted": [],
-    "updatedAt": "2026-11-28T19:55:50.366Z",
+    "updatedAt": "2026-11-28T19:55:51.900Z",
     "displayName": "N30o0my",
     "postponed": {
       "p-mwrzru8ebbcc": 18
@@ -104,8 +104,13 @@
       "p-mwseo38k78f9": 0,
       "p-mwseubuef84b": 1
     },
-    "current": "p-mwseubuef84b",
-    "word": {},
+    "current": "p-mwseup0gc70c",
+    "word": {
+      "p-mwseup0gc70c": {
+        "s": "6Kv+9OSu5Ko=",
+        "g": []
+      }
+    },
     "wordle": {}
   },
   "azzah": {
