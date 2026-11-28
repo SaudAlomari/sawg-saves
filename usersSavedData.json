@@ -255,7 +255,8 @@
       "p-mwpkkea5a20f",
       "p-mwpjwz4o8915",
       "p-mwpkukvcde0f",
-      "p-mwps2rvnd79c"
+      "p-mwps2rvnd79c",
+      "p-mwseup0gc70c"
     ],
     "skipped": [],
     "hinted": [
@@ -276,20 +277,11 @@
     },
     "extra": {
       "p-mwseo38k78f9": 0,
-      "p-mwseubuef84b": 1
+      "p-mwseubuef84b": 1,
+      "p-mwseup0gc70c": 1
     },
-    "word": {
-      "p-mwseup0gc70c": {
-        "s": "2Kre9eauzqs=",
-        "g": [
-          "اتين",
-          "بلهر",
-          "تمكر",
-          "وزدس"
-        ]
-      }
-    },
+    "word": {},
     "current": "p-mwseup0gc70c",
-    "updatedAt": "2026-11-28T17:25:31.378Z"
+    "updatedAt": "2026-11-28T17:26:35.642Z"
   }
 }
