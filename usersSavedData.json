@@ -196,14 +196,16 @@
       "p-mwpevcfx"
     ],
     "skipped": [],
-    "hinted": [],
+    "hinted": [
+      "p-mwpg9p1o#0#s"
+    ],
     "postponed": {},
     "postpones": 0,
     "misses": {},
     "extra": {},
     "word": {},
     "current": "p-mwpg9p1o",
-    "updatedAt": "2026-11-28T16:44:27.571Z"
+    "updatedAt": "2026-11-28T16:46:34.065Z"
   },
   "conan": {
     "solved": [
