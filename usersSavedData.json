@@ -236,9 +236,14 @@
       "p-mwseubuef84b": 1,
       "p-mwseup0gc70c": 1
     },
-    "word": {},
-    "current": "p-mwrztu85ee7d",
-    "updatedAt": "2026-11-28T17:30:19.192Z"
+    "word": {
+      "p-mwseuyo15faf": {
+        "s": "wK7vq9P11a/Pqw==",
+        "g": []
+      }
+    },
+    "current": "p-mwseuyo15faf",
+    "updatedAt": "2026-11-28T17:30:20.979Z"
   },
   "conan": {
     "solved": [
