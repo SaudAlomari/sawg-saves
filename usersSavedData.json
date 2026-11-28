@@ -31,7 +31,7 @@
     ],
     "skipped": [],
     "hinted": [],
-    "updatedAt": "2026-11-28T18:54:24.743Z",
+    "updatedAt": "2026-11-28T19:19:42.661Z",
     "anonymous": true,
     "postponed": {},
     "postpones": 0,
@@ -63,8 +63,11 @@
       }
     },
     "wordle": {
-      "cur": null,
-      "bought": 2,
+      "cur": {
+        "s": "xfXgrtOr",
+        "g": []
+      },
+      "bought": 3,
       "won": 2
     }
   },
