@@ -246,7 +246,9 @@
       "p-mwseubuef84b"
     ],
     "skipped": [],
-    "hinted": [],
+    "hinted": [
+      "p-mwpdpl6p#0#s"
+    ],
     "postponed": {
       "p-mwpevcfx": 7,
       "p-mwpjwz4o8915": 14
@@ -263,6 +265,6 @@
     },
     "word": {},
     "current": "p-mwpdpl6p",
-    "updatedAt": "2026-11-28T17:11:36.769Z"
+    "updatedAt": "2026-11-28T17:11:46.003Z"
   }
 }
