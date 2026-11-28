@@ -374,13 +374,15 @@
     "hinted": [],
     "postponed": {},
     "postpones": 0,
-    "misses": {},
+    "misses": {
+      "p-mwpjnkp81149": 1
+    },
     "extra": {
       "p-mwseo38k78f9": 0
     },
     "word": {},
     "wordle": {},
     "current": "p-mwpjnkp81149",
-    "updatedAt": "2026-11-28T19:25:18.362Z"
+    "updatedAt": "2026-11-28T19:26:04.928Z"
   }
 }
