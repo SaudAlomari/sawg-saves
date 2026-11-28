@@ -93,7 +93,7 @@
     ],
     "skipped": [],
     "hinted": [],
-    "updatedAt": "2026-11-28T19:58:22.503Z",
+    "updatedAt": "2026-11-28T19:58:39.647Z",
     "displayName": "N30o0my",
     "postponed": {
       "p-mwrzru8ebbcc": 18
@@ -108,7 +108,9 @@
     "word": {
       "p-mwseup0gc70c": {
         "s": "ware9eSu5Ko=",
-        "g": []
+        "g": [
+          "قلوب"
+        ]
       }
     },
     "wordle": {}
