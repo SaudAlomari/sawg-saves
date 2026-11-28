@@ -242,7 +242,8 @@
       "p-mwpevcfx",
       "p-mwpj7dcnfcf3",
       "p-mwpjqt1t4c90",
-      "p-mwtklfu5a552"
+      "p-mwtklfu5a552",
+      "p-mwseubuef84b"
     ],
     "skipped": [],
     "hinted": [],
@@ -257,21 +258,11 @@
       "p-mwpjqt1t4c90": 1
     },
     "extra": {
-      "p-mwseo38k78f9": 0
+      "p-mwseo38k78f9": 0,
+      "p-mwseubuef84b": 1
     },
-    "word": {
-      "p-mwseubuef84b": {
-        "s": "76v+9Miv66o=",
-        "g": [
-          "تلين",
-          "قافه",
-          "مكبة",
-          "سشطد",
-          "رثحج"
-        ]
-      }
-    },
+    "word": {},
     "current": "p-mwseubuef84b",
-    "updatedAt": "2026-11-28T17:09:47.508Z"
+    "updatedAt": "2026-11-28T17:11:33.056Z"
   }
 }
