@@ -377,10 +377,15 @@
       "p-mwseo38k78f9": 0,
       "p-mwseubuef84b": 1
     },
-    "word": {},
+    "word": {
+      "p-mwseup0gc70c": {
+        "s": "7Kv+9OGu0Ks=",
+        "g": []
+      }
+    },
     "wordle": {},
-    "current": "p-mwpkukvcde0f",
-    "updatedAt": "2026-11-30T19:36:33.539Z"
+    "current": "p-mwseup0gc70c",
+    "updatedAt": "2026-11-30T19:36:38.048Z"
   },
   "daryl": {
     "solved": [
