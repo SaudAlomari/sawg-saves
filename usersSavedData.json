@@ -387,10 +387,15 @@
       "p-mwseubuef84b": 1,
       "p-mwseup0gc70c": 1
     },
-    "word": {},
+    "word": {
+      "p-mwseuyo15faf": {
+        "s": "wK7tq8f13a/kqg==",
+        "g": []
+      }
+    },
     "wordle": {},
-    "current": "p-mwrztu85ee7d",
-    "updatedAt": "2026-11-30T19:39:21.778Z"
+    "current": "p-mwseuyo15faf",
+    "updatedAt": "2026-11-30T19:39:24.649Z"
   },
   "daryl": {
     "solved": [
