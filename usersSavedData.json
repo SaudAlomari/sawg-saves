@@ -360,7 +360,8 @@
       "p-mwpj7dcnfcf3",
       "p-mwtklfu5a552",
       "p-mwseubuef84b",
-      "p-mwpkukvcde0f"
+      "p-mwpkukvcde0f",
+      "p-mwseup0gc70c"
     ],
     "skipped": [],
     "hinted": [
@@ -375,21 +376,13 @@
     "misses": {},
     "extra": {
       "p-mwseo38k78f9": 0,
-      "p-mwseubuef84b": 1
+      "p-mwseubuef84b": 1,
+      "p-mwseup0gc70c": 1
     },
-    "word": {
-      "p-mwseup0gc70c": {
-        "s": "7Kv+9OGu0Ks=",
-        "g": [
-          "سلام",
-          "بيتن",
-          "حعرو"
-        ]
-      }
-    },
+    "word": {},
     "wordle": {},
     "current": "p-mwseup0gc70c",
-    "updatedAt": "2026-11-30T19:37:23.961Z"
+    "updatedAt": "2026-11-30T19:37:31.808Z"
   },
   "daryl": {
     "solved": [
