@@ -368,7 +368,8 @@
       "p-mwrzru8ebbcc"
     ],
     "skipped": [
-      "p-mwpdpl6p"
+      "p-mwpdpl6p",
+      "p-mwpkkea5a20f"
     ],
     "hinted": [
       "p-mwpdpl6p#0#s",
@@ -387,8 +388,8 @@
     },
     "word": {},
     "wordle": {},
-    "current": "p-mwpdpl6p",
-    "updatedAt": "2026-11-30T19:38:48.885Z"
+    "current": "p-mwrztu85ee7d",
+    "updatedAt": "2026-11-30T19:38:52.099Z"
   },
   "daryl": {
     "solved": [
