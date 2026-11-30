@@ -370,7 +370,8 @@
       "p-mwseuyo15faf",
       "p-mws1x4m3a65f",
       "p-mws1i26kea8b",
-      "p-mws1kfie2552"
+      "p-mws1kfie2552",
+      "p-mwse2ukr8d47"
     ],
     "skipped": [
       "p-mwpdpl6p",
@@ -392,12 +393,13 @@
       "p-mwseubuef84b": 1,
       "p-mwseup0gc70c": 1,
       "p-mwseuyo15faf": 2,
-      "p-mws1x4m3a65f": 1
+      "p-mws1x4m3a65f": 1,
+      "p-mwse2ukr8d47": 1
     },
     "word": {},
     "wordle": {},
     "current": "p-mwse2ukr8d47",
-    "updatedAt": "2026-11-30T19:41:38.086Z"
+    "updatedAt": "2026-11-30T19:41:56.831Z"
   },
   "daryl": {
     "solved": [
