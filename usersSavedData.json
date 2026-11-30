@@ -370,10 +370,10 @@
       "p-mwpdpl6p#1#b"
     ],
     "postponed": {
-      "p-mwpdpl6p": 12,
+      "p-mwpdpl6p": 15,
       "p-mwpkkea5a20f": 12
     },
-    "postpones": 2,
+    "postpones": 3,
     "misses": {},
     "extra": {
       "p-mwseo38k78f9": 0,
@@ -383,7 +383,7 @@
     "word": {},
     "wordle": {},
     "current": "p-mwpdpl6p",
-    "updatedAt": "2026-11-30T19:37:58.538Z"
+    "updatedAt": "2026-11-30T19:38:13.380Z"
   },
   "daryl": {
     "solved": [
