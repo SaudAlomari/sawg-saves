@@ -188,7 +188,8 @@
       "p-mwtkmsj34809",
       "p-mwrzru8ebbcc",
       "p-mx3v7qm982e9",
-      "p-mwrztu85ee7d"
+      "p-mwrztu85ee7d",
+      "p-mwseuyo15faf"
     ],
     "skipped": [
       "p-mwseo38k78f9",
@@ -201,13 +202,14 @@
     "misses": {
       "p-mwpjnkp81149": 2
     },
-    "updatedAt": "2026-12-02T16:53:48.475Z",
+    "updatedAt": "2026-12-02T16:54:33.450Z",
     "extra": {
       "p-mx3v2rqa578a": 0,
       "p-mx3v40zsac02": 0,
       "p-mx3v4czr07d7": 0,
       "p-mx3v58dw15e2": 0,
-      "p-mx3v7qm982e9": 0
+      "p-mx3v7qm982e9": 0,
+      "p-mwseuyo15faf": 2
     },
     "word": {
       "p-mwseo38k78f9": {
@@ -241,16 +243,6 @@
           "سجين",
           "سكين",
           "سهين"
-        ]
-      },
-      "p-mwseuyo15faf": {
-        "s": "0K7BqtP10q/Cqw==",
-        "g": [
-          "تنالب",
-          "بماوس",
-          "رباذع",
-          "دزابع",
-          "طشابع"
         ]
       }
     },
