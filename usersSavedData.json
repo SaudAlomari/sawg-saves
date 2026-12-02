@@ -191,7 +191,7 @@
     "misses": {
       "p-mwpjnkp81149": 2
     },
-    "updatedAt": "2026-12-02T16:30:40.105Z",
+    "updatedAt": "2026-12-02T16:31:02.024Z",
     "extra": {
       "p-mx3v2rqa578a": 0,
       "p-mx3v40zsac02": 0
@@ -210,7 +210,9 @@
       },
       "p-mwseubuef84b": {
         "s": "wKrx9O2uz6s=",
-        "g": []
+        "g": [
+          "ملعب"
+        ]
       }
     },
     "wordle": {},
