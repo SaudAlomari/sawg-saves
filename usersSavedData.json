@@ -187,14 +187,16 @@
     "misses": {
       "p-mwpjnkp81149": 2
     },
-    "updatedAt": "2026-12-02T16:22:04.344Z",
+    "updatedAt": "2026-12-02T16:23:21.196Z",
     "extra": {
       "p-mx3v2rqa578a": 0
     },
     "word": {
       "p-mwseo38k78f9": {
         "s": "2PXWr86r",
-        "g": []
+        "g": [
+          "سال"
+        ]
       }
     },
     "wordle": {},
