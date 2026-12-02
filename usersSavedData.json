@@ -180,14 +180,16 @@
       "p-mx3v2rqa578a",
       "p-mwtkqf1p253c"
     ],
-    "skipped": [],
+    "skipped": [
+      "p-mwseo38k78f9"
+    ],
     "hinted": [],
     "postponed": {},
     "postpones": 0,
     "misses": {
       "p-mwpjnkp81149": 2
     },
-    "updatedAt": "2026-12-02T16:26:25.529Z",
+    "updatedAt": "2026-12-02T16:28:01.217Z",
     "extra": {
       "p-mx3v2rqa578a": 0
     },
