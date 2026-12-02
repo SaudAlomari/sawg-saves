@@ -176,7 +176,8 @@
       "p-mwpkkea5a20f",
       "p-mwpkukvcde0f",
       "p-mwps2rvnd79c",
-      "p-mwqp8rur2ddd"
+      "p-mwqp8rur2ddd",
+      "p-mx3v2rqa578a"
     ],
     "skipped": [],
     "hinted": [],
@@ -185,8 +186,10 @@
     "misses": {
       "p-mwpjnkp81149": 2
     },
-    "updatedAt": "2026-12-02T16:19:12.596Z",
-    "extra": {},
+    "updatedAt": "2026-12-02T16:21:42.560Z",
+    "extra": {
+      "p-mx3v2rqa578a": 0
+    },
     "word": {},
     "wordle": {},
     "current": "p-mx3v2rqa578a"
