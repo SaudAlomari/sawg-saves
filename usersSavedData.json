@@ -193,7 +193,7 @@
     "misses": {
       "p-mwpjnkp81149": 2
     },
-    "updatedAt": "2026-12-02T16:36:01.343Z",
+    "updatedAt": "2026-12-02T16:36:23.779Z",
     "extra": {
       "p-mx3v2rqa578a": 0,
       "p-mx3v40zsac02": 0,
@@ -224,7 +224,9 @@
       },
       "p-mwseup0gc70c": {
         "s": "76v+9OGu0qs=",
-        "g": []
+        "g": [
+          "لايس"
+        ]
       }
     },
     "wordle": {},
