@@ -193,7 +193,7 @@
     "misses": {
       "p-mwpjnkp81149": 2
     },
-    "updatedAt": "2026-12-02T16:35:58.806Z",
+    "updatedAt": "2026-12-02T16:36:01.343Z",
     "extra": {
       "p-mx3v2rqa578a": 0,
       "p-mx3v40zsac02": 0,
@@ -221,10 +221,14 @@
           "صقمط",
           "شيمح"
         ]
+      },
+      "p-mwseup0gc70c": {
+        "s": "76v+9OGu0qs=",
+        "g": []
       }
     },
     "wordle": {},
-    "current": "p-mx3v4czr07d7"
+    "current": "p-mwseup0gc70c"
   },
   "saliha": {
     "solved": [],
