@@ -38,7 +38,7 @@
     ],
     "skipped": [],
     "hinted": [],
-    "updatedAt": "2026-12-02T17:54:53.482Z",
+    "updatedAt": "2026-12-02T17:57:00.756Z",
     "anonymous": true,
     "postponed": {},
     "postpones": 0,
@@ -79,7 +79,9 @@
     "wordle": {
       "cur": {
         "s": "66vS9cCv0qs=",
-        "g": []
+        "g": [
+          "ابتو"
+        ]
       },
       "bought": 4,
       "won": 2
